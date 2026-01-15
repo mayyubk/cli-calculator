@@ -208,3 +208,10 @@ Wait for consent; never auto-create ADRs. Group related decisions (stacks, authe
 
 ## Code Standards
 See `.specify/memory/constitution.md` for code quality, testing, performance, security, and architecture principles.
+
+## Active Technologies
+- Python 3.12+ + None (standard library only) (001-cli-calculator)
+- N/A (stateless calculator) (001-cli-calculator)
+
+## Recent Changes
+- 001-cli-calculator: Added Python 3.12+ + None (standard library only)
